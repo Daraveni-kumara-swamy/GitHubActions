@@ -1,0 +1,13 @@
+ name: GHA-First-test
+ 
+ on:
+    push
+ jobs:
+    b16 first jobs: 
+     runs on: ubuntu latest
+     
+     
+    steps:
+      -name: "message"
+       run: echo "it's my first project"
+    
